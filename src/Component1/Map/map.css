@@ -1,0 +1,17 @@
+.scroll-set {
+  max-height: 500px;
+  overflow-y: auto;
+  overscroll-behavior: contain; /* isolate scroll */
+  scroll-behavior: smooth;
+  -ms-overflow-style: none; /* IE 10+ */
+  scrollbar-width: thin;     /* Firefox */
+}
+
+/* Optional: Hide Scrollbar in WebKit (Chrome, Edge) */
+.scroll-set::-webkit-scrollbar {
+  width: 6px;
+}
+.scroll-set::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
