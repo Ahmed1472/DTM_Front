@@ -25,6 +25,7 @@ export function useServiceData() {
     { name: "Cupping Therapy", key: "Cupping_Therapy", price: "" },
     { name: "Sports Massage", key: "Sports_Massage", price: "" },
     { name: "Chiropractic Services", key: "Chiropractic_Services", price: "" },
+    { name: "Circumcision Services", key: "Circumcision_Services", price: "" },
     { name: "Sexual Health Screens", key: "Sexual_Health_Screens", price: "" },
     { name: "All Blood Tests", key: "All_Blood_Tests", price: "" },
     {name: "Alcohol and Drug Tests",key: "Alcohol_and_Drug_Tests",price: "",},

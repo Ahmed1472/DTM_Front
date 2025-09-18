@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import BreadCrumb from '../../../Shared/BreadCrumb/BreadCrumb';
-import ServiceDetailsThumb from '/images/BoxingDetail.jpg';
+// import ServiceDetailsThumb from '/images/BoxingDetail.jpg';
+import CircumcisionImg from '/images/Circumcision.jpg'
 import {
     FaArrowRight,
     FaArrowRightLong,
@@ -41,7 +42,7 @@ const CircumcisionServiceDetails = () => {
                                 data-aos-duration='500'
                             >
                                 <img
-                                    src={ServiceDetailsThumb}
+                                    src={CircumcisionImg}
                                     draggable='false'
                                     className='w-full'
                                 />
@@ -58,14 +59,15 @@ const CircumcisionServiceDetails = () => {
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
-                                Boxing Medical Exams to Get You Fight-Ready.
+                                What We Offer
                             </h2>
                             <p
                                 className='font-AlbertSans text-TextColor2-0 mt-5'
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
-                                Whether you’re aiming for amateur competitions or a pro debut, a boxing medical is often required before you can step into the ring. At DriveThruMedics, we offer detailed, affordable medical exams that meet England Boxing standards. Our dedicated doctors are here to ensure you’re ready to compete safely and confidently.
+                                Our circumcision procedures are available for boys aged 0 to 2 years, performed by GPs and surgeons with over 20 years of clinical experience in circumcisions. We support families seeking circumcision for religious, cultural, or personal reasons, using modern, child-friendly techniques to ensure a supportive and respectful experience.
+                                Our clinics operate nationwide, and we offer multilingual support in over 10 languages so families from all backgrounds feel confident and cared for.
                             </p>
                             <div className='grid grid-cols-1 md:grid-cols-2 sm:items-center gap-8 mb-14'>
                             </div>
@@ -74,48 +76,82 @@ const CircumcisionServiceDetails = () => {
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
-                                What’s Involved in a Boxing Sport Medical?
+                                Age & Pricing
                             </h2>
                             <img src="" alt="" />
-                            <p
-                                className='font-AlbertSans text-TextColor2-0 mt-6 mb-6'
+                            <ul className='font-AlbertSans text-TextColor2-0 list-disc mt-8'
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
-                                Our assessments are completed by GMC-registered doctors and are designed to meet the Group 2 medical standards required for licensed drivers. Typically, your exam will include:
-                            </p>
-                            <ul className='font-AlbertSans text-TextColor2-0 list-disc'
-                                data-aos='fade-up'
-                                data-aos-duration='500'
-                            >
-                                <li >ID verification, including proof of address</li>
-                                <li>A review of your medical history</li>
-                                <li>Physical assessments such as height, weight, blood pressure, and heart rate
-                                </li>
-                                <li>An eye test</li>
+                                <li><b>0 to 12 months</b> – £150</li>
+                                <li><b>1 to 2 years</b> – £200</li>
+                                <li><b>Over 2 years</b> – Please contact us to discuss your options directly</li>
                             </ul>
                             <h2
-                                className='font-AlbertSans font-bold text-[28px] text-HeadingColor-0 capitalize mt-24'
+                                className='font-AlbertSans font-bold text-[28px] text-HeadingColor-0 capitalize mt-8'
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
                                 Why Choose DriveThruMedics?
                             </h2>
+                            <ul className='font-AlbertSans text-TextColor2-0 list-disc mt-8 '
+                                data-aos='fade-up'
+                                data-aos-duration='500'
+                            >
+                                <li className='mb-2'>🩺 <b>Doctor-led care</b> – Performed by experienced GPs and surgeons with 20+ years in practice</li>
+                                <li className='mb-2'>📍 <b>Clinics across the UK</b> – Easy access for families nationwide</li>
+                                <li className='mb-2'>🌍 <b>Multilingual support</b> – Over 10 languages including Urdu, Arabic, Punjabi, Bengali, Somali and more</li>
+                                <li className='mb-2'>🧼 <b>Sterile environment</b> – Clean, clinical settings for maximum safety and hygiene</li>
+                                <li className='mb-2'>✅ <b>Low-risk procedure</b> – Quick and effective with excellent aftercare</li>
+                                <li className='mb-2'>🤝 <b>Cultural and religious sensitivity</b> – Trusted by diverse communities</li>
+                                <li className='mb-2'>📞 <b>24-hour support line</b> – For reassurance and post-procedure queries</li>
+                            </ul>
                             <p
                                 className='font-AlbertSans text-TextColor2-0 mt-6 mb-4'
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
-                                With a fee of just £60, our taxi medical exams are competitively priced, and we offer flexible appointments, including evenings and weekends. With clinics in key cities across the country, we make it convenient for you to get the assessment you need, wherever you’re located. Our service works with various councils, so you can be confident that our exams meet council standards.
+                                We will walk you through all the <b>benefits and potential risks</b> so you can make a confident, informed decision.
                             </p>
+
+                            <h2
+                                className='font-AlbertSans font-bold text-[23px] text-HeadingColor-0 capitalize mt-8'
+                                data-aos='fade-up'
+                                data-aos-duration='500'
+                            >
+                                What to Expect
+                            </h2>
+                            <ul className='font-AlbertSans text-TextColor2-0 list-disc mt-8 '
+                                data-aos='fade-up'
+                                data-aos-duration='500'
+                            >
+                                <li className='mb-2'><b>Pre-procedure consultation</b> – Discuss your child’s health, ask questions, and receive tailored guidance</li>
+                                <li className='mb-2'><b>On the day</b> – The procedure takes 20–30 minutes and is performed under safe, local anaesthesia</li>
+                                <li className='mb-2'><b>Aftercare</b> – You'll receive a healing pack, detailed instructions, and a 24-hour contact line for reassurance</li>
+                                <li className='mb-2'><b>Optional follow-up</b> – If required for extra peace of mind</li>
+                            </ul>
+
+                            <h2
+                                className='font-AlbertSans font-bold text-[23px] text-HeadingColor-0 capitalize mt-8'
+                                data-aos='fade-up'
+                                data-aos-duration='500'
+                            >
+                                Book or Enquire
+                            </h2>
+
                             <p
                                 className='font-AlbertSans text-TextColor2-0 mt-6 mb-4'
                                 data-aos='fade-up'
                                 data-aos-duration='500'
                             >
-                                Choose DriveThruMedics for a quick, reliable, and affordable taxi medical that keeps you safely on the road.
+                                📞<b>Ready to book or have questions?</b>
+                                Our friendly, multilingual team is here to help. We’ll guide you through the entire process and find the nearest clinic that suits your needs.
                             </p>
-                            <Faq />
+                            <p
+                                className='font-AlbertSans text-TextColor2-0 mt-6 mb-4'
+                                data-aos='fade-up'
+                                data-aos-duration='500'
+                            ><b>Contact us today</b> to speak with an advisor or to schedule your consultation.</p>
                         </div>
                         <div className='col-span-3 lg:col-span-1'>
                             <div
@@ -185,10 +221,10 @@ const CircumcisionServiceDetails = () => {
                                     />
                                 </div>
                                 {(() => {
-                                    const Service = subServices.find(service => service.key === "Boxing_Sport");
+                                    const Service = subServices.find(service => service.key === "Circumcision_Services");
                                     return (
                                         <h6 className='font-AlbertSans font-medium text-lg text-white mt-9 mb-2'>
-                                            Boxing Medicals – ONLY <span className='text-xl font-bold'> £{Service?.price}</span>
+                                            Circumcision Service – ONLY <span className='text-xl font-bold'> £{Service?.price}</span>
                                         </h6>
                                     );
                                 })()}

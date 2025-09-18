@@ -22,8 +22,8 @@ const BookingModal = ({ isOpen, onClose }) => {
     expiry: '',
     cvc: ''
   });
-  const chiropractic = subServices.find(s => s.key === 'Chiropractic_Services');
-  const halfPrice = chiropractic ? Number(chiropractic.price) / 2 : 0;
+  const circumcision = subServices.find(s => s.key === 'Circumcision_Services');
+  const halfPrice = circumcision ? Number(circumcision.price) / 2 : 0;
 
   useEffect(() => {
     let openTimeout, closeTimeout;
@@ -39,7 +39,7 @@ const BookingModal = ({ isOpen, onClose }) => {
       clearTimeout(closeTimeout);
     };
   }, [isOpen]);
-  
+
 
   const getEndTimeByService = (startTime, serviceName) => {
     const durations = {
@@ -54,6 +54,7 @@ const BookingModal = ({ isOpen, onClose }) => {
       Alcohol_and_Drug_Tests: 15,
       Exercise_ECG: 45,
       IV_Drip_Medical: 60,
+      Circumcision_Services: 30,
     };
 
     const minutesToAdd = durations[serviceName.replace(/\s+/g, '_')] || 20;
@@ -98,7 +99,7 @@ const BookingModal = ({ isOpen, onClose }) => {
     setUserErrors((prev) => ({ ...prev, [name]: '' }));
 
     if (name === 'service') {
-      const advanceService = ['Chiropractic_Services'];
+      const advanceService = ['Circumcision_Services'];
       const serviceKey = value.replace(/\s+/g, '_');
       const requires = advanceService.includes(serviceKey);
       setRequiresAdvance(requires);
